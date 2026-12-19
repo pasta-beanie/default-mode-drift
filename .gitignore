@@ -1,0 +1,10 @@
+example/drift.jsonl
+example/kept/
+.*.lock
+.*.tmp
+__pycache__/
+.DS_Store
+/drift.jsonl
+/kept/
+/config.json
+/loops/
